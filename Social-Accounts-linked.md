@@ -7,5 +7,11 @@
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/7df3f4fa-9a25-4829-a225-e54735afee51)
 3. Choose that Facebook page that you want to link to ayrshare so you will be able to post any content:
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/40da2e88-acbf-4bef-8dc6-ff3e1c0ac364)
-
-
+---
+# Connect Instagram
+1. You need to create or turn your personal Instagram account to **Business account**:
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/92d60b2f-428f-4f82-ae68-148f8c348d66)
+2. Connect that Instagram account to your Facebook page:
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/53093324-21b5-4ac2-8a9c-07610330b1fc)
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/3fa9628b-4686-4230-9e7b-7ed195a6219a)
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/ff553f38-b673-4a1c-a18a-bec3560cf2db)
