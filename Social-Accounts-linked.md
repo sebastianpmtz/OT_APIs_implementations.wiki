@@ -15,3 +15,10 @@
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/53093324-21b5-4ac2-8a9c-07610330b1fc)
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/3fa9628b-4686-4230-9e7b-7ed195a6219a)
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/ff553f38-b673-4a1c-a18a-bec3560cf2db)
+3. After connecting your **Business Instagram Account** with your **Facebook Page** you now will be able to link your Instagram account with ayrshare:
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/15a9385c-b37c-4971-97bf-c9a31a3bcadb)
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/ac6624b1-f6c0-4125-b5af-8aff7cb07c46)
+---
+# Connect "X" (Twitter)
+1. You just need to previously have a X account, click on *X/Twitter Click to Link* and link it.
+![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/61b0d612-d48f-4dfe-bd94-c0679aa2992e)
