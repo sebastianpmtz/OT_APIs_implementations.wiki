@@ -1,1 +1,1 @@
-Quiubo
+[Social Accounts linked](https://github.com/sebastianpmtz/OT_APIs_implementations/wiki/Ayrshare-Doc/Social-Accounts-linked)
