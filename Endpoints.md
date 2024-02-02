@@ -1,5 +1,5 @@
 Create paid ads from organic posts.
-- ##[**Ads**](https://docs.ayrshare.com/rest-api/endpoints/ads)
+- [**Ads**](https://docs.ayrshare.com/rest-api/endpoints/ads)
 ---
 Get real-time analytical data for posts and social accounts, such as clicks, likes, shares, followers, and impressions.
 - [**Analytics**](https://docs.ayrshare.com/rest-api/endpoints/analytics)
@@ -19,30 +19,39 @@ Add and delete RSS feeds for automated posting.
 Generate new social post and rewrite post using ChatGPT (**MAX PACK REQUIRED**).
 - [**Generate**](https://docs.ayrshare.com/rest-api/endpoints/generate)
 ---
-Create paid ads from organic posts.
+Automatically generate hashtags for posts based on the most relevant keywords. Takes into account real-time hashtag popularity.
 - [**Hashtags**](https://docs.ayrshare.com/rest-api/endpoints/hashtags)
 ---
-Create paid ads from organic posts.
+Get the history of a post or all posts.
 - [**History**](https://docs.ayrshare.com/rest-api/endpoints/history)
 ---
-Create paid ads from organic posts.
+Can shorten links to include in social posts (**MAX PACK REQUIRED**).
+- [**Links**](https://docs.ayrshare.com/rest-api/endpoints/links)
+---
+Upload and manage the images and videos.
 - [**Media**](https://docs.ayrshare.com/rest-api/endpoints/media)
 ---
-Create paid ads from organic posts.
+Schedule posts, auto hashtag, auto-post schedule, and more: Facebook Pages, Facebook Groups, Instagram, LinkedIn, X/Twitter, Pinterest, YouTube, Telegram, Google Business Profile, Reddit, & TikTok.
 - [**Post**](https://docs.ayrshare.com/rest-api/endpoints/post)
 ---
-Create paid ads from organic posts.
+Create and manage multiple user profiles.
 - [**Profiles**](https://docs.ayrshare.com/rest-api/endpoints/profiles)
 ---
-Create paid ads from organic posts.
-- [**Short**](https://docs.ayrshare.com/rest-api/endpoints/shorten)
----
-Create paid ads from organic posts.
+Auto-generate social media creatives and graphics (**MAX PACK REQUIRED**).
 - [**Social-template**](https://docs.ayrshare.com/rest-api/endpoints/social-template)
 ---
-Create paid ads from organic posts.
+Get details on a user's social media account including linked social networks and social usernames.
 - [**User**](https://docs.ayrshare.com/rest-api/endpoints/user)
 ---
-Create paid ads from organic posts.
+Useful for pre-validating a post before publishing.
+- [**Validate**](https://docs.ayrshare.com/rest-api/endpoints/validate)
+---
+Register webhooks to receive updates on events.
 - [**Webhooks**](https://docs.ayrshare.com/rest-api/endpoints/webhooks)
+---
+Reference for the error codes you will see on Ayrshare.
+- [**Errors**](https://docs.ayrshare.com/rest-api/errors)
+---
+The Max Pack offers additional social media API endpoints and features to power our platform.
+- [**Max-Pack**](https://docs.ayrshare.com/rest-api/max-pack)
 ---
