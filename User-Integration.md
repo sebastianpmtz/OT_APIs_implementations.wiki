@@ -5,6 +5,8 @@ The only interaction the users will have with Ayrshare is through the social net
 We can customize many portions of the social linkage page for either all users or specific users.
 - Add your own company logo or remove entirely.
 - Select which social networks your users can access.
-- Remove links to help pages and [add your own help pages](https://docs.ayrshare.com/multiple-client-accounts/create-manage-multi-account-profiles#help-links-visible).
+- Remove links to help pages and [add our own help pages](https://docs.ayrshare.com/multiple-client-accounts/create-manage-multi-account-profiles#help-links-visible).
 - Add or remove the [profile image](https://docs.ayrshare.com/multiple-client-accounts/create-manage-multi-account-profiles#profile-image-and-log-out-visible) and logout for your users.
 - Set the [top and sub headers](https://docs.ayrshare.com/rest-api/endpoints/profiles#create-a-user-profile) on the social account linkage page. We can show your user's name, their business, another message, or remove entirely.
+
+---
