@@ -16,7 +16,7 @@ Post, reply, get, and delete comments on a post.
 Add and delete RSS feeds for automated posting.
 - [**Feed**](https://docs.ayrshare.com/rest-api/endpoints/feed)
 ---
-Generate new social post and rewrite post using ChatGPT (*MAX PACK REQUIRED*).
+Generate new social post and rewrite post using ChatGPT (**MAX PACK REQUIRED**).
 - [**Generate**](https://docs.ayrshare.com/rest-api/endpoints/generate)
 ---
 Create paid ads from organic posts.
