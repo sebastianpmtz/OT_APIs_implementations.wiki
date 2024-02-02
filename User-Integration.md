@@ -1,4 +1,5 @@
 The only interaction the users will have with Ayrshare is through the social networks linking page. Ayrshare organizes each of the users into what is called a 'User Profile'. A User Profile can have one connection to each social network.
+
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/7bc36e52-82be-40d6-9c69-49f356f87032)
 ## Page Customization:
 We can customize many portions of the social linkage page for either all users or specific users.
