@@ -15,4 +15,4 @@ Each of your users is set up as an Ayrshare user profile. A user profile gets on
 - A common workflow is to make two endpoint calls from the app or platform. 1) [create](https://docs.ayrshare.com/rest-api/endpoints/profiles#create-a-new-profile) a new Ayrshare profile and 2) [generate](https://docs.ayrshare.com/rest-api/endpoints/profiles#generate-a-jwt) the JWT URL to display the social linkage page to our user.
 - After the user links their social media accounts we will be able to post to and manage their accounts via the API.
 
-~~During our onboarding as a Business Plan client, we'll receive a personalized integration package with important set up and domain information, example endpoint calls, and more.~~
+==During our onboarding as a Business Plan client, we'll receive a personalized integration package with important set up and domain information, example endpoint calls, and more.==
