@@ -1,22 +1,22 @@
 Create paid ads from organic posts.
 - [**Ads**](https://docs.ayrshare.com/rest-api/endpoints/ads)
 ---
-Create paid ads from organic posts.
+Get real-time analytical data for posts and social accounts, such as clicks, likes, shares, followers, and impressions.
 - [**Analytics**](https://docs.ayrshare.com/rest-api/endpoints/analytics)
 ---
-Create paid ads from organic posts.
+Sets up pre-defined posting schedules. For example, you can create a schedule to only post at 9 AM, 2 PM, and 5 PM, and using this schedule when posting will find the next available time slot.
 - [**Auto-schedule**](https://docs.ayrshare.com/rest-api/endpoints/auto-schedule)
 ---
-Create paid ads from organic posts.
+Look up users' or companies' social media public information, such as followers, profiles image, and websites. These users and companies do not need to be a linked Ayrshare user.
 - [**Brand**](https://docs.ayrshare.com/rest-api/endpoints/brand)
 ---
-Create paid ads from organic posts.
+Post, reply, get, and delete comments on a post.
 - [**Comments**](https://docs.ayrshare.com/rest-api/endpoints/comments)
 ---
-Create paid ads from organic posts.
+Add and delete RSS feeds for automated posting.
 - [**Feed**](https://docs.ayrshare.com/rest-api/endpoints/feed)
 ---
-Create paid ads from organic posts.
+Generate new social post and rewrite post using ChatGPT (*MAX PACK REQUIRED*).
 - [**Generate**](https://docs.ayrshare.com/rest-api/endpoints/generate)
 ---
 Create paid ads from organic posts.
