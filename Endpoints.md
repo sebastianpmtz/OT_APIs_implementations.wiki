@@ -1,6 +1,5 @@
-- [Ads](https://docs.ayrshare.com/rest-api/endpoints/ads)
-
 Create paid ads from organic posts.
+- [Ads](https://docs.ayrshare.com/rest-api/endpoints/ads)
 ---
 - [Analytics](https://docs.ayrshare.com/rest-api/endpoints/analytics)
 - [Auto-schedule](https://docs.ayrshare.com/rest-api/endpoints/auto-schedule)
