@@ -2,6 +2,7 @@ The only interaction the users will have with Ayrshare is through the social net
 
 ![image](https://github.com/sebastianpmtz/OT_APIs_implementations/assets/104516515/7bc36e52-82be-40d6-9c69-49f356f87032)
 ## Page Customization:
+
 We can customize many portions of the social linkage page for either all users or specific users.
 - Add your own company logo or remove entirely.
 - Select which social networks your users can access.
@@ -10,3 +11,6 @@ We can customize many portions of the social linkage page for either all users o
 - Set the [top and sub headers](https://docs.ayrshare.com/rest-api/endpoints/profiles#create-a-user-profile) on the social account linkage page. We can show your user's name, their business, another message, or remove entirely.
 
 ---
+
+## API Integration for Business:
+
