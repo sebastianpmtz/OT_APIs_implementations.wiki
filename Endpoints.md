@@ -10,7 +10,7 @@
 - [Media](https://docs.ayrshare.com/rest-api/endpoints/media)
 - [Post](https://docs.ayrshare.com/rest-api/endpoints/post)
 - [Profiles](https://docs.ayrshare.com/rest-api/endpoints/profiles)
-- [Short](https://docs.ayrshare.com/rest-api/endpoints/short)
+- [Short](https://docs.ayrshare.com/rest-api/endpoints/shorten)
 - [Social-template](https://docs.ayrshare.com/rest-api/endpoints/social-template)
 - [User](https://docs.ayrshare.com/rest-api/endpoints/user)
 - [Webhooks](https://docs.ayrshare.com/rest-api/endpoints/webhooks)
