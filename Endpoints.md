@@ -1,5 +1,5 @@
 Create paid ads from organic posts.
-- [**Ads**](https://docs.ayrshare.com/rest-api/endpoints/ads)
+- ##[**Ads**](https://docs.ayrshare.com/rest-api/endpoints/ads)
 ---
 Get real-time analytical data for posts and social accounts, such as clicks, likes, shares, followers, and impressions.
 - [**Analytics**](https://docs.ayrshare.com/rest-api/endpoints/analytics)
