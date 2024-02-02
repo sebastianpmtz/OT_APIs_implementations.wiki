@@ -16,3 +16,4 @@ Each of your users is set up as an Ayrshare user profile. A user profile gets on
 - After the user links their social media accounts we will be able to post to and manage their accounts via the API.
 
 **`During our onboarding as a Business Plan client, we'll receive a personalized integration package with important set up and domain information, example endpoint calls, and more.`**
+- Use the `/profiles/generateJWT` endpoint to have Ayrshare create the token and social linking URL. Open the social linking URL in a new tab or window, allowing our users to easily link their social networks.
